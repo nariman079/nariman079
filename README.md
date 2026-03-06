@@ -35,20 +35,7 @@ Welcome to my profile! I specialize in building scalable backend services, autom
 
 </div>
 
----
 
-## 📊 GitHub Stats
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=nariman079&show_icons=true&theme=dark&hide_border=true" height="150" alt="stats graph" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nariman079&layout=compact&theme=dark&hide_border=true" height="150" alt="top langs" />
-</div>
-
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=nariman079&style=flat-square&color=blue" alt="profile views" />
-</div>
-
----
 
 ## 🚀 Current Focus
 
